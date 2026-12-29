@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreePalestine — HWID Spoofer for Windows</title>
+  <meta name="description" content="FreePalestine أداة HWID Spoofer على مستوى Kernel لـ Windows — ابقَ خاصاً والعب للأبد بدون إعادة تثبيت النظام." />
+  <link rel="icon" href="assets/icon_256.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <img src="assets/icon_256.png" alt="FreePalestine" />
+        <span>Free<span class="accent">Palestine</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">المميزات</a>
+        <a href="#how">كيف يعمل</a>
+        <a href="#spoof">المعرّفات</a>
+        <a href="#anticheat">الحماية</a>
+        <a href="#check">فحص الجهاز</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#download" class="btn btn-primary btn-sm">تجربة مجانية</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <div class="hero-tags">
+          <span>Windows</span><span>Kernel-Level</span><span>5 Anti-Cheat</span>
+        </div>
+        <h1>HWID Spoofer <span class="accent">لـ Windows</span></h1>
+        <p class="hero-slogan">ابقَ خاصاً. العب للأبد.</p>
+        <p>
+          FreePalestine يزوّر هويتك كاملة على مستوى Kernel — من TPM والأم إلى
+          MAC و EDID — بدون إعادة تثبيت Windows وبدون ترك أي أثر.
+        </p>
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary btn-lg">ابدأ تجربتك المجانية</a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">عرض الأسعار</a>
+        </div>
+        <ul class="hero-proof">
+          <li>24h تجربة مجانية</li>
+          <li>بدون بطاقة ائتمانية</li>
+          <li>إعداد في 60 ثانية</li>
+          <li>حالة توافق مباشرة</li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <div class="launcher-mock">
+          <div class="mock-header">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="mock-title">FreePalestine — HWID Spoofer</span>
+          </div>
+          <div class="mock-body stats-body">
+            <div class="stats-row">
+              <div class="stat"><strong data-count="12480">0</strong><span>HWID Spoofed</span></div>
+              <div class="stat"><strong data-count="893">0</strong><span>Ban Bypassed</span></div>
+              <div class="stat"><strong data-count="2140">0</strong><span>Active Users</span></div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-bar-head"><span>Spoofing Process</span><span class="stat-pct">87%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="stat-feed">
+              <div class="feed-line"><i class="feed-dot ok"></i>Disk Serial — randomized</div>
+              <div class="feed-line"><i class="feed-dot ok"></i>MAC Address — randomized</div>
+              <div class="feed-line"><i class="feed-dot ok"></i>Machine GUID — regenerated</div>
+              <div class="feed-line"><i class="feed-dot run"></i>SMBIOS — spoofing…</div>
+            </div>
+            <div class="mock-note"><i data-lucide="zap"></i> Spoof متاح بعد تفعيل الاشتراك</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Anticheat marquee ===== -->
+  <section class="games-strip">
+    <div class="container">
+      <p class="strip-label">5 أنظمة حماية + FiveM — كلها مغطاة</p>
+      <div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="section" id="how">
+    <div class="container">
+      <h2 class="section-title">كيف يعمل؟</h2>
+      <p class="section-sub">ثلاث خطوات تفصلك عن هوية عتاد جديدة — بدون إعادة تثبيت Windows.</p>
+      <div class="grid steps-grid">
+        <article class="card step-card">
+          <span class="step-num">01</span>
+          <h3>فعّل اشتراكك</h3>
+          <p>ابدأ تجربتك المجانية لمدة 24 ساعة أو فعّل ترخيصك — بدون بطاقة ائتمانية.</p>
+        </article>
+        <article class="card step-card">
+          <span class="step-num">02</span>
+          <h3>شغّل FreePalestine</h3>
+          <p>شغّل البرنامج مرة واحدة — يعمل على مستوى Kernel قبل أن تبدأ اللعبة.</p>
+        </article>
+        <article class="card step-card">
+          <span class="step-num">03</span>
+          <h3>العب بدون قيود</h3>
+          <p>أطلق لعبتك — FreePalestine يتولى المعرّفات المدعومة طالما الاشتراك فعال.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== What we spoof ===== -->
+  <section class="section section-alt" id="spoof">
+    <div class="container">
+      <h2 class="section-title">ماذا يزوّر FreePalestine؟</h2>
+      <p class="section-sub">كل قطعة في جهازك تحمل معرّفات فريدة يمكن لأنظمة الحماية قراءتها — نحن نغيّرها جميعاً.</p>
+      <div class="spoof-grid" id="spoofGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section-title">مصمم للنجاة من الحظر</h2>
+      <p class="section-sub">تغطية شاملة بأمان وأقصى سرية.</p>
+      <div class="grid features-grid">
+        <article class="card">
+          <i data-lucide="fingerprint" class="icon"></i>
+          <h3>تغيير HWID كامل</h3>
+          <p>جميع المعرّفات: Machine GUID، سيريال الهاردات، TPM، SMBIOS، GPU، و MAC.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="shield" class="icon"></i>
+          <h3>دعم Anti-Cheat</h3>
+          <p>تغطية لأنظمة الحماية الرئيسية مع تحديثات فورية لكل تغيير في الحماية.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="database" class="icon"></i>
+          <h3>Backup &amp; Restore</h3>
+          <p>احفظ هويتك الأصلية واسترجعها بضغطة زر في أي وقت بدون أي مخاطرة.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="zap" class="icon"></i>
+          <h3>تفعيل فوري</h3>
+          <p>عملية Spoof سريعة خلال ثوانٍ مع إعادة تشغيل واحدة فقط.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="lock" class="icon"></i>
+          <h3>آمن وخفي</h3>
+          <p>عمل على مستوى Kernel بتصميم لا يُكتشف وبدون آثار بعد الاسترجاع.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="layers" class="icon"></i>
+          <h3>ملفات HWID متعددة</h3>
+          <p>بدّل بين هويات عتاد مختلفة في ثوانٍ — ملف لكل جهاز تريده.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Device fingerprint check ===== -->
+  <section class="section section-alt" id="check">
+    <div class="container narrow">
+      <h2 class="section-title">افحص ما يعرفه الإنترنت عن جهازك</h2>
+      <p class="section-sub">هذه المعلومات التي يمكن لأي موقع جمعها عنك بدون إذن — جزء فقط من هويتك الرقمية.</p>
+      <div class="fingerprint-box">
+        <div class="fp-grid" id="fpGrid"></div>
+        <p class="fp-note"><i data-lucide="alert-triangle"></i> هذه ليست الـ HWID الكامل — المعرّفات العميقة (سيريال الهارد، SMBIOS، MAC) لا يمكن قراءتها من المتصفح، وهي ما يستهدفه FreePalestine.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Anticheat products ===== -->
+  <section class="section" id="anticheat">
+    <div class="container">
+      <h2 class="section-title">حالة منتجات FreePalestine</h2>
+      <p class="section-sub">توافق مباشر لكل منتج — يُراقب ويُحدّث باستمرار.</p>
+      <div class="ac-status-grid" id="acStatusGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Comparison ===== -->
+  <section class="section section-alt">
+    <div class="container narrow">
+      <h2 class="section-title">هل يمكنك تغيير الـ HWID بدون استبدال جهازك؟</h2>
+      <p class="section-sub">نعم. كل قطعة في جهازك تحمل معرّفات فريدة — استبدال العتاد قد يكلف أكثر من $1,500.</p>
+      <div class="compare-box">
+        <div class="compare-col bad">
+          <h4>جهاز جديد</h4>
+          <ul>
+            <li>كلفة العتاد: <strong>$1,500+</strong></li>
+            <li>أسابيع من الإعداد والترحيل</li>
+            <li>إعادة تثبيت Windows لا تغيّر الـ HWID</li>
+            <li>الحظر قد يعود مع العتاد الجديد</li>
+          </ul>
+        </div>
+        <div class="compare-col good">
+          <h4>FreePalestine</h4>
+          <ul>
+            <li>يبدأ من <strong>$9/شهر</strong></li>
+            <li>يعمل خلال 60 ثانية</li>
+            <li>بدون إعادة تثبيت Windows</li>
+            <li>ملفات HWID غير محدودة</li>
+            <li>ضمان استرداد إذا فشل</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <h2 class="section-title">خطط الاشتراك</h2>
+      <p class="section-sub">اختَر خطتك — كل الخطط تشمل تجربة 24 ساعة مجانية.</p>
+      <div class="pricing-toggle">
+        <button class="toggle active" data-cycle="monthly">شهري</button>
+        <button class="toggle" data-cycle="yearly">سنوي <span class="save">وفّر 25%</span></button>
+      </div>
+      <div class="grid pricing-grid">
+        <article class="card price-card">
+          <h3>أساسي</h3>
+          <div class="price"><span class="amount" data-m="9" data-y="81">$9</span><span class="period">/ شهر</span></div>
+          <ul>
+            <li>Spoof أساسي للمعرّفات الرئيسية</li>
+            <li>ملف HWID واحد</li>
+            <li>دعم جهاز واحد</li>
+            <li>دعم عبر البريد</li>
+          </ul>
+          <a href="#download" class="btn btn-ghost">اختر الخطة</a>
+        </article>
+        <article class="card price-card popular">
+          <span class="popular-badge">الأكثر طلباً</span>
+          <h3>احترافي</h3>
+          <div class="price"><span class="amount" data-m="19" data-y="171">$19</span><span class="period">/ شهر</span></div>
+          <ul>
+            <li>Spoof شامل لجميع المعرّفات</li>
+            <li>ملفات HWID غير محدودة</li>
+            <li>دعم جهازين</li>
+            <li>دعم فني مباشر 24/7</li>
+            <li>أولوية في التحديثات</li>
+          </ul>
+          <a href="#download" class="btn btn-primary">اختر الخطة</a>
+        </article>
+        <article class="card price-card">
+          <h3>أسطوري</h3>
+          <div class="price"><span class="amount" data-m="39" data-y="351">$39</span><span class="period">/ شهر</span></div>
+          <ul>
+            <li>كل مزايا الاحترافي</li>
+            <li>أجهزة متعددة (5)</li>
+            <li>أولوية قصوى في الدعم</li>
+            <li>ملفات HWID مخصصة</li>
+            <li>مدير حساب مخصص</li>
+          </ul>
+          <a href="#download" class="btn btn-ghost">اختر الخطة</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Free trial CTA ===== -->
+  <section class="section section-alt">
+    <div class="container narrow" style="text-align:center">
+      <h2 class="section-title">جرّب FreePalestine مجاناً لمدة 24 ساعة</h2>
+      <p class="section-sub">اختبر جميع أنظمة الحماية على جهازك — بدون بطاقة وبدون أي التزام. إذا لم يعمل كما وعدناك، لم تخسر شيئاً.</p>
+      <a href="#download" class="btn btn-primary btn-lg">ابدأ التجربة المجانية</a>
+      <p class="trial-points">كل أنظمة الحماية مشمولة · بدون بطاقة · سطر واحد للتفعيل · يتوقف تلقائياً بعد 24 ساعة</p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container narrow">
+      <h2 class="section-title">أسئلة شائعة</h2>
+      <div class="faq-list" id="faqList">
+        <details class="faq-item"><summary>ما هو HWID وما أهميته؟</summary><p>HWID هو معرّف فريد لجهازك تجمعه أنظمة الحماية لحظر الأجهزة المخالفة. تغيير الـ HWID يمنح جهازك هوية عتاد جديدة تماماً.</p></details>
+        <details class="faq-item"><summary>هل أحتاج لإعادة تثبيت Windows؟</summary><p>لا. FreePalestine يعمل على مستوى Kernel ويغيّر المعرّفات أثناء التشغيل — لا حاجة لأي إعادة تثبيت أو تغيير في النظام.</p></details>
+        <details class="faq-item"><summary>هل هناك تجربة مجانية؟</summary><p>نعم، تجربة مجانية لمدة 24 ساعة تشمل جميع أنظمة الحماية المدعومة — بدون بطاقة ائتمانية.</p></details>
+        <details class="faq-item"><summary>هل الاشتراك يدعم أكثر من جهاز؟</summary><p>نعم. الخطة الاحترافية تدعم جهازين والخطة الأسطورية تدعم خمسة أجهزة مع إمكانية الربط والفصل في أي وقت.</p></details>
+        <details class="faq-item"><summary>هل Spoof آمن على جهازي؟</summary><p>نعم، البرنامج مصمم ليكون آمناً وقابلاً للاسترجاع بالكامل — يمكنك استعادة هويتك الأصلية في أي وقت.</p></details>
+        <details class="faq-item"><summary>كيف يتم الدفع؟</summary><p>نقبل الدفع عبر البطاقات الائتمانية وخدمات الدفع الإلكتروني الشائعة، مع تسليم المفتاح فوراً.</p></details>
+        <details class="faq-item"><summary>هل هناك استرداد؟</summary><p>نعم، نوفر ضمان استرداد خلال 7 أيام من أول اشتراك إذا لم تكن راضياً عن الخدمة.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Download CTA ===== -->
+  <section class="section download" id="download">
+    <div class="container">
+      <h2 class="section-title">جاهز تبدأ؟</h2>
+      <p class="section-sub">حمّل البرنامج الآن — يتطلب اشتراكاً فعالاً للعمل.</p>
+      <div class="download-box">
+        <div>
+          <h3>Windows</h3>
+          <p>Windows 10 / 11 — 64-bit</p>
+          <a href="downloads/FreePalestine-Release.zip" class="btn btn-primary btn-lg">تحميل النسخة الحالية</a>
+        </div>
+        <div class="download-meta">
+          <span>الإصدار: v2.4.1</span>
+          <span>الحجم: ~63 MB</span>
+          <span>آخر تحديث: ديسمبر 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <a href="#hero" class="logo"><img src="assets/icon_256.png" alt="" /><span>Free<span class="accent">Palestine</span></span></a>
+        <p>أداة HWID Spoofer على مستوى Kernel مع اشتراكات مرنة ودعم على مدار الساعة.</p>
+      </div>
+      <div class="footer-col">
+        <h4>روابط</h4>
+        <a href="#features">المميزات</a>
+        <a href="#how">كيف يعمل</a>
+        <a href="#spoof">المعرّفات</a>
+        <a href="#check">فحص الجهاز</a>
+        <a href="#anticheat">أنظمة الحماية</a>
+        <a href="#pricing">الأسعار</a>
+      </div>
+      <div class="footer-col">
+        <h4>الدعم</h4>
+        <a href="#">مركز المساعدة</a>
+        <a href="#">حالة الخدمة</a>
+        <a href="#">التواصل معنا</a>
+        <a href="#">سياسة الخصوصية</a>
+      </div>
+      <div class="footer-col">
+        <h4>الاشتراك</h4>
+        <a href="#pricing">خطط الاشتراك</a>
+        <a href="#">استرداد الأموال</a>
+        <a href="#">الشروط والأحكام</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 FreePalestine. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
