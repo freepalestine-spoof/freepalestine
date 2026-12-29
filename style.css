@@ -30,7 +30,8 @@ body {
 
 /* ===== Buttons ===== */
 .btn {
-  display: inline-block;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  vertical-align: middle;
   border: none;
   cursor: pointer;
   border-radius: 12px;
@@ -555,3 +556,7 @@ body > * { position: relative; z-index: 1; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ===== Discord icon ===== */
+.dc-icon { width: 1.15em; height: 1.15em; flex-shrink: 0; }
+.footer-col a .dc-icon { width: 15px; height: 15px; vertical-align: -3px; margin-inline-end: 6px; }
