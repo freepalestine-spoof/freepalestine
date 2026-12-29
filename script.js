@@ -9,15 +9,16 @@ const products = [
 ];
 
 // ===== Spoofed hardware identifiers =====
+const IS_EN_EARLY = document.documentElement.lang === "en";
 const spoofed = [
-  { title: "CPU · TPM", desc: "معالج + TPM", tag: "Spoofed", icon: "cpu" },
-  { title: "Motherboard", desc: "لوحة الأم والسيريال", tag: "Spoofed", icon: "circuit-board" },
-  { title: "RAM", desc: "سيريالات الذاكرة", tag: "Randomized", icon: "memory-stick" },
-  { title: "NVMe / Disk", desc: "معرّف القرص والسيريال", tag: "Spoofed", icon: "hard-drive" },
-  { title: "Network Card", desc: "عنوان MAC", tag: "Randomized", icon: "wifi" },
-  { title: "Monitor", desc: "EDID الشاشة", tag: "Spoofed", icon: "monitor" },
-  { title: "GPU", desc: "معرّف كرت الشاشة", tag: "Spoofed", icon: "component" },
-  { title: "USB / Peripherals", desc: "معرّفات الأجهزة الطرفية", tag: "Randomized", icon: "usb" }
+  { title: "CPU · TPM", desc: IS_EN_EARLY ? "Processor + TPM" : "معالج + TPM", tag: "Spoofed", icon: "cpu" },
+  { title: "Motherboard", desc: IS_EN_EARLY ? "Board serial" : "لوحة الأم والسيريال", tag: "Spoofed", icon: "circuit-board" },
+  { title: "RAM", desc: IS_EN_EARLY ? "Memory serials" : "سيريالات الذاكرة", tag: "Randomized", icon: "memory-stick" },
+  { title: "NVMe / Disk", desc: IS_EN_EARLY ? "Disk ID & serial" : "معرّف القرص والسيريال", tag: "Spoofed", icon: "hard-drive" },
+  { title: "Network Card", desc: IS_EN_EARLY ? "MAC address" : "عنوان MAC", tag: "Randomized", icon: "wifi" },
+  { title: "Monitor", desc: IS_EN_EARLY ? "Screen EDID" : "EDID الشاشة", tag: "Spoofed", icon: "monitor" },
+  { title: "GPU", desc: IS_EN_EARLY ? "Graphics card ID" : "معرّف كرت الشاشة", tag: "Spoofed", icon: "component" },
+  { title: "USB / Peripherals", desc: IS_EN_EARLY ? "Peripheral IDs" : "معرّفات الأجهزة الطرفية", tag: "Randomized", icon: "usb" }
 ];
 
 const palette = [
@@ -83,6 +84,17 @@ acGrid.innerHTML = products.map((p, i) => {
 }).join("");
 
 // ===== Device fingerprint check =====
+const IS_EN = document.documentElement.lang === "en";
+const L = IS_EN ? {
+  fetching: "Fetching…", unavailable: "Unavailable",
+  labels: ["IP Address", "GPU (WebGL)", "Screen", "Timezone", "Language", "Platform", "Browser", "Cookies", "Touch"],
+  touchPts: n => n + " points", touchNone: "None"
+} : {
+  fetching: "جاري الجلب…", unavailable: "غير متاح",
+  labels: ["عنوان IP", "كرت الشاشة GPU", "الشاشة", "المنطقة الزمنية", "اللغة", "النظام", "المتصفح", "الكوكيز", "اللمس"],
+  touchPts: n => n + " نقطة", touchNone: "لا يوجد"
+};
+
 (function fingerprint() {
   const grid = document.getElementById("fpGrid");
   if (!grid) return;
@@ -90,15 +102,15 @@ acGrid.innerHTML = products.map((p, i) => {
   const items = [];
   const add = (label, value) => items.push({ label, value });
 
-  add("IP Address", "جاري الجلب…");
-  add("GPU (WebGL)", "—");
-  add("Screen", `${screen.width} × ${screen.height} @ ${window.devicePixelRatio}x`);
-  add("Timezone", Intl.DateTimeFormat().resolvedOptions().timeZone);
-  add("Language", navigator.language);
-  add("Platform", navigator.platform || "—");
-  add("Browser", navigator.userAgent.split(") ").pop()?.split(" ")[0] || navigator.userAgent.slice(0, 40));
-  add("Cookies", navigator.cookieEnabled ? "Enabled" : "Disabled");
-  add("Touch", navigator.maxTouchPoints > 0 ? `${navigator.maxTouchPoints} points` : "None");
+  add(L.labels[0], L.fetching);
+  add(L.labels[1], "—");
+  add(L.labels[2], `${screen.width} × ${screen.height} @ ${window.devicePixelRatio}x`);
+  add(L.labels[3], Intl.DateTimeFormat().resolvedOptions().timeZone);
+  add(L.labels[4], navigator.language);
+  add(L.labels[5], navigator.platform || "—");
+  add(L.labels[6], navigator.userAgent.split(") ").pop()?.split(" ")[0] || navigator.userAgent.slice(0, 40));
+  add(L.labels[7], navigator.cookieEnabled ? (IS_EN ? "Enabled" : "مفعّل") : (IS_EN ? "Disabled" : "معطّل"));
+  add(L.labels[8], navigator.maxTouchPoints > 0 ? L.touchPts(navigator.maxTouchPoints) : L.touchNone);
 
   try {
     const c = document.createElement("canvas");
@@ -113,7 +125,7 @@ acGrid.innerHTML = products.map((p, i) => {
   fetch("https://api.ipify.org?format=json")
     .then(r => r.json())
     .then(d => { items[0].value = d.ip; render(); })
-    .catch(() => { items[0].value = "غير متاح"; render(); });
+    .catch(() => { items[0].value = L.unavailable; render(); });
 
   function render() {
     grid.innerHTML = items.map(i =>
@@ -134,7 +146,7 @@ document.querySelectorAll(".toggle").forEach(btn => {
       el.textContent = "$" + (yearly ? Math.round(y / 12) : m);
     });
     document.querySelectorAll(".price .period").forEach(el => {
-      el.textContent = yearly ? "/ شهر — فوترة سنوية" : "/ شهر";
+      el.textContent = yearly ? (IS_EN ? "/mo — billed yearly" : "/ شهر — فوترة سنوية") : (IS_EN ? "/mo" : "/ شهر");
     });
   });
 });

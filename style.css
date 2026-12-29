@@ -560,3 +560,16 @@ body > * { position: relative; z-index: 1; }
 /* ===== Discord icon ===== */
 .dc-icon { width: 1.15em; height: 1.15em; flex-shrink: 0; }
 .footer-col a .dc-icon { width: 15px; height: 15px; vertical-align: -3px; margin-inline-end: 6px; }
+
+.pricing-grid.single { max-width: 520px; }
+
+/* ===== Language toggle ===== */
+.lang-toggle {
+  font-size: .8rem; font-weight: 800; color: var(--muted); text-decoration: none;
+  border: 1px solid var(--border); border-radius: 8px; padding: 5px 12px;
+  transition: color .15s, border-color .15s;
+}
+.lang-toggle:hover { color: var(--accent); border-color: var(--primary); }
+
+/* English font */
+html[lang="en"] body { font-family: "Inter", "Segoe UI", system-ui, sans-serif; }

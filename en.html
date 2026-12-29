@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FreePalestine — HWID Spoofer for Windows</title>
+  <meta name="description" content="FreePalestine is a kernel-level HWID Spoofer for Windows — stay private and play forever, no OS reinstall required." />
+  <link rel="icon" href="assets/icon_256.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">
+        <img src="assets/icon_256.png" alt="FreePalestine" />
+        <span>Free<span class="accent">Palestine</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#spoof">Spoofed IDs</a>
+        <a href="#anticheat">Anti-Cheat</a>
+        <a href="#check">Device Check</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://discord.gg/gSVhAg9XhP" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><svg class="dc-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Free Trial</a>
+        <a href="index.html" class="lang-toggle" aria-label="العربية">عربي</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <div class="hero-tags">
+          <span>Windows</span><span>Kernel-Level</span><span>5 Anti-Cheat</span>
+        </div>
+        <h1>HWID Spoofer <span class="accent">for Windows</span></h1>
+        <p class="hero-slogan">Stay Private. Play Forever.</p>
+        <p>
+          FreePalestine is a professional kernel-level HWID Spoofer that rewrites
+          every identifier on your machine — from disk serials and MAC to SMBIOS —
+          so you start with a clean slate.
+        </p>
+        <div class="hero-actions">
+          <a href="https://discord.gg/gSVhAg9XhP" target="_blank" rel="noopener" class="btn btn-primary btn-lg"><svg class="dc-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Start Free Trial — Discord</a>
+          <a href="#pricing" class="btn btn-ghost btn-lg">View Pricing</a>
+        </div>
+        <ul class="hero-proof">
+          <li>3-day free trial</li>
+          <li>No credit card</li>
+          <li>60-second setup</li>
+          <li>Live compatibility status</li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <div class="launcher-mock">
+          <div class="mock-header">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="mock-title">FreePalestine — HWID Spoofer</span>
+          </div>
+          <div class="mock-body stats-body">
+            <div class="stats-row">
+              <div class="stat"><strong data-count="12480">0</strong><span>HWID Spoofed</span></div>
+              <div class="stat"><strong data-count="893">0</strong><span>Ban Bypassed</span></div>
+              <div class="stat"><strong data-count="2140">0</strong><span>Active Users</span></div>
+            </div>
+            <div class="stat-bar">
+              <div class="stat-bar-head"><span>Spoofing Process</span><span class="stat-pct">87%</span></div>
+              <div class="bar"><i></i></div>
+            </div>
+            <div class="stat-feed">
+              <div class="feed-line"><i class="feed-dot ok"></i>Disk Serial — randomized</div>
+              <div class="feed-line"><i class="feed-dot ok"></i>MAC Address — randomized</div>
+              <div class="feed-line"><i class="feed-dot ok"></i>Machine GUID — regenerated</div>
+              <div class="feed-line"><i class="feed-dot run"></i>SMBIOS — spoofing…</div>
+            </div>
+            <div class="mock-note"><i data-lucide="zap"></i> Spoof available after subscription</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Anticheat marquee ===== -->
+  <section class="games-strip">
+    <div class="container">
+      <p class="strip-label">5 anti-cheat systems + FiveM — all covered</p>
+      <div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div>
+    </div>
+  </section>
+
+  <!-- ===== How it works ===== -->
+  <section class="section" id="how">
+    <div class="container">
+      <h2 class="section-title">How it works</h2>
+      <p class="section-sub">Three steps to a brand-new hardware identity — no Windows reinstall.</p>
+      <div class="grid steps-grid">
+        <article class="card step-card">
+          <span class="step-num">01</span>
+          <h3>Activate your plan</h3>
+          <p>Join our Discord server and get a free 3-day trial key instantly.</p>
+        </article>
+        <article class="card step-card">
+          <span class="step-num">02</span>
+          <h3>Run FreePalestine</h3>
+          <p>Launch the tool once — it works at kernel level before your game starts.</p>
+        </article>
+        <article class="card step-card">
+          <span class="step-num">03</span>
+          <h3>Play unrestricted</h3>
+          <p>Launch your game — FreePalestine handles supported identifiers while your plan is active.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== What we spoof ===== -->
+  <section class="section section-alt" id="spoof">
+    <div class="container">
+      <h2 class="section-title">What does FreePalestine spoof?</h2>
+      <p class="section-sub">Every part of your PC carries unique identifiers that anti-cheats can read — we change them all.</p>
+      <div class="spoof-grid" id="spoofGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section-title">Built to survive bans</h2>
+      <p class="section-sub">Full coverage with maximum safety and stealth.</p>
+      <div class="grid features-grid">
+        <article class="card">
+          <i data-lucide="fingerprint" class="icon"></i>
+          <h3>Full HWID change</h3>
+          <p>Every identifier: Machine GUID, disk serials, TPM, SMBIOS, GPU and MAC.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="shield" class="icon"></i>
+          <h3>Anti-Cheat support</h3>
+          <p>Coverage for all major anti-cheat systems with instant updates for every change.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="database" class="icon"></i>
+          <h3>Backup &amp; Restore</h3>
+          <p>Save your original identity and restore it with one click — zero risk.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="zap" class="icon"></i>
+          <h3>Instant activation</h3>
+          <p>Spoof completes in seconds with just a single reboot.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="lock" class="icon"></i>
+          <h3>Safe &amp; undetected</h3>
+          <p>Kernel-level design that leaves no traces after restore.</p>
+        </article>
+        <article class="card">
+          <i data-lucide="layers" class="icon"></i>
+          <h3>Multiple HWID profiles</h3>
+          <p>Switch between different hardware identities in seconds — one profile per machine.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Device fingerprint check ===== -->
+  <section class="section section-alt" id="check">
+    <div class="container narrow">
+      <h2 class="section-title">See what the internet knows about your device</h2>
+      <p class="section-sub">This is what any website can collect about you without permission — only part of your digital identity.</p>
+      <div class="fingerprint-box">
+        <div class="fp-grid" id="fpGrid"></div>
+        <p class="fp-note"><i data-lucide="alert-triangle"></i> This is NOT your full HWID — deep identifiers (disk serial, SMBIOS, MAC) can't be read by a browser. That's exactly what FreePalestine targets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Anticheat products ===== -->
+  <section class="section" id="anticheat">
+    <div class="container">
+      <h2 class="section-title">FreePalestine product status</h2>
+      <p class="section-sub">Live compatibility for every product — monitored and updated continuously.</p>
+      <div class="ac-status-grid" id="acStatusGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Comparison ===== -->
+  <section class="section section-alt">
+    <div class="container narrow">
+      <h2 class="section-title">Can you change your HWID without replacing your PC?</h2>
+      <p class="section-sub">Yes. Every part carries unique identifiers — replacing hardware can cost $1,500+.</p>
+      <div class="compare-box">
+        <div class="compare-col bad">
+          <h4>Brand new PC</h4>
+          <ul>
+            <li>Hardware cost: <strong>$1,500+</strong></li>
+            <li>Weeks of setup and migration</li>
+            <li>Windows reinstall doesn't change HWID</li>
+            <li>Ban can return with new hardware</li>
+          </ul>
+        </div>
+        <div class="compare-col good">
+          <h4>FreePalestine</h4>
+          <ul>
+            <li>Just <strong>$20/month</strong></li>
+            <li>Works in 60 seconds</li>
+            <li>No Windows reinstall</li>
+            <li>Unlimited HWID profiles</li>
+            <li>Refund if it fails</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <h2 class="section-title">Subscription</h2>
+      <p class="section-sub">One plan with every feature — $20/month. Try it free for 3 days via Discord.</p>
+      <div class="grid pricing-grid single">
+        <article class="card price-card popular">
+          <span class="popular-badge">The only plan</span>
+          <h3>FreePalestine Pro</h3>
+          <div class="price"><span class="amount">$20</span><span class="period">/ month</span></div>
+          <ul>
+            <li>Full spoof for all identifiers</li>
+            <li>Unlimited HWID profiles</li>
+            <li>Two devices supported</li>
+            <li>24/7 direct support</li>
+            <li>Priority updates</li>
+            <li>Custom HWID profiles</li>
+          </ul>
+          <a href="https://discord.gg/gSVhAg9XhP" target="_blank" rel="noopener" class="btn btn-primary"><svg class="dc-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Subscribe Now — $20/mo</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Free trial CTA ===== -->
+  <section class="section section-alt">
+    <div class="container narrow" style="text-align:center">
+      <h2 class="section-title">Try FreePalestine free for 3 days</h2>
+      <p class="section-sub">Join our Discord server and get a free 3-day trial key — no card, no commitment.</p>
+      <a href="https://discord.gg/gSVhAg9XhP" target="_blank" rel="noopener" class="btn btn-primary btn-lg"><svg class="dc-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Join Our Discord Server</a>
+      <p class="trial-points">All anti-cheat systems included · No card required · Instant key via Discord · Official server</p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container narrow">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list" id="faqList">
+        <details class="faq-item"><summary>What is HWID and why does it matter?</summary><p>HWID is a unique identifier for your machine that anti-cheats collect to ban offending hardware. Changing your HWID gives your PC a completely new hardware identity.</p></details>
+        <details class="faq-item"><summary>Do I need to reinstall Windows?</summary><p>No. FreePalestine works at kernel level and changes identifiers at runtime — no reinstall or system modification needed.</p></details>
+        <details class="faq-item"><summary>Is there a free trial?</summary><p>Yes — a free 3-day trial covering all supported anti-cheat systems. Join our Discord server and get your key instantly.</p></details>
+        <details class="faq-item"><summary>Does the subscription support multiple devices?</summary><p>Yes. The plan supports two devices with link/unlink available anytime.</p></details>
+        <details class="faq-item"><summary>Is spoofing safe on my machine?</summary><p>Yes — the tool is designed to be safe and fully reversible. You can restore your original identity at any time.</p></details>
+        <details class="faq-item"><summary>How does payment work?</summary><p>We accept major credit cards and popular e-payment methods, with instant key delivery.</p></details>
+        <details class="faq-item"><summary>Is there a refund?</summary><p>Yes — we offer a 7-day refund on your first subscription if you're not satisfied.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Download CTA ===== -->
+  <section class="section download" id="download">
+    <div class="container">
+      <h2 class="section-title">Ready to start?</h2>
+      <p class="section-sub">Download the tool now — requires an active subscription to work.</p>
+      <div class="download-box">
+        <div>
+          <h3>Windows</h3>
+          <p>Windows 10 / 11 — 64-bit</p>
+          <a href="https://github.com/freepalestine-spoof/freepalestine/releases/latest/download/FreePalestine-Release.zip" class="btn btn-primary btn-lg">Download Latest Release</a>
+        </div>
+        <div class="download-meta">
+          <span>Version: v2.4.1</span>
+          <span>Size: ~63 MB</span>
+          <span>Last updated: December 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <a href="#hero" class="logo"><img src="assets/icon_256.png" alt="" /><span>Free<span class="accent">Palestine</span></span></a>
+        <p>Kernel-level HWID Spoofer with flexible subscriptions and 24/7 support.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Links</h4>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#spoof">Spoofed IDs</a>
+        <a href="#check">Device Check</a>
+        <a href="#anticheat">Anti-Cheat</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Service Status</a>
+        <a href="https://discord.gg/gSVhAg9XhP" target="_blank" rel="noopener"><svg class="dc-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Discord Server</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Subscription</h4>
+        <a href="#pricing">Plans</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 FreePalestine. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
